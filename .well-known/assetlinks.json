@@ -1,8 +1,0 @@
-[{
-  "relation": ["delegate_permission/common.handle_all_urls"],
-  "target": {
-    "namespace": "android_app",
-    "package_name": "com.juegoramdom2026.juegorandom",
-    "sha256_cert_fingerprints": ["56:51:56:9B:FE:D6:62:18:38:76:62:76:A9:D8:CE:B4:31:DE:4D:1C:F7:53:81:FB:0D:9F:E6:62:69:C7:94:57"]
-  }
-}]
